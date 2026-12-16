@@ -7,7 +7,9 @@
   "chk_3": true,
   "chk_4": true,
   "chk_5": true,
-  "global_ban_halls": [],
+  "global_ban_halls": [
+    "SHR 002"
+  ],
   "global_ban_shubas": [],
   "global_exceptions": "",
   "global_included": "",
