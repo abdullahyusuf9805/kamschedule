@@ -16,7 +16,7 @@
   "preset_all": false,
   "preset_evening": false,
   "preset_except_mon": false,
-  "preset_morning": false,
+  "preset_morning": true,
   "preset_only_mon": false,
   "prev_slide_2": [
     8,
